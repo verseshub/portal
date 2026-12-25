@@ -1,0 +1,97 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>YUCH Portal</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#100d0f;color:#f1d4ac;font-family:system-ui,-apple-system,sans-serif}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;border:0;background:none}button:focus-visible{outline:2px solid #fff5d9;outline-offset:4px}main{height:100dvh;min-height:0;display:grid;grid-template-rows:1fr auto;isolation:isolate;background:radial-gradient(ellipse at 50% 48%,#33241e 0%,#171313 45%,#080708 90%)}.screen{min-height:0;position:relative;display:grid;place-items:center;overflow:hidden}.screen[hidden]{display:none}.home{display:flex;flex-direction:column;gap:clamp(38px,9vh,90px);justify-content:center;align-items:center}.cap{position:relative;isolation:isolate;width:min(65vw,310px);height:clamp(94px,17vh,155px);border-radius:50%;background:linear-gradient(145deg,#fff8,#fff0 21%),linear-gradient(165deg,#9d171e 0%,#e33e43 20%,#b60f17 50%,#57050c 88%);box-shadow:inset 0 5px 7px #ffcbbaa0,inset 0 -13px 17px #330006c9,0 5px 0 #84252b,0 10px 0 #351a1d,0 13px 0 #a4947b,0 18px 0 #322825,0 25px 35px #000d,0 0 35px #a913192b;transform:translateY(-8px);transition:transform .12s,filter .12s}.cap:before{content:"";position:absolute;top:10%;left:12%;width:74%;height:37%;border-radius:50%;background:linear-gradient(180deg,#fff9,#fff1 80%);filter:blur(1px);transform:rotate(-6deg);pointer-events:none}.cap:after{content:"";position:absolute;width:21%;height:15%;top:16%;left:23%;border-radius:45%;background:#fff9;filter:blur(3px);transform:rotate(-9deg)}.cap.blue{background:linear-gradient(145deg,#fff8,#fff0 21%),linear-gradient(165deg,#21498d 0%,#4f92e2 20%,#1450b3 50%,#061734 88%);box-shadow:inset 0 5px 7px #aed7ffa0,inset 0 -13px 17px #011330c9,0 5px 0 #1b3e7d,0 10px 0 #162635,0 13px 0 #a4947b,0 18px 0 #262b33,0 25px 35px #000d,0 0 35px #1464c82b}.cap:active{transform:translateY(2px);filter:brightness(.9)}.plaque{justify-self:center;align-self:end;margin:0 0 max(17px,env(safe-area-inset-bottom));min-width:150px;text-align:center;border-radius:9px;padding:8px 22px 7px;background:linear-gradient(180deg,#e5bc7e,#986534 8%,#b89052 47%,#845529 92%,#44291e);border:1px solid #c3a36d;box-shadow:0 3px 7px #0009,inset 0 1px 1px #ffe3ac,inset 0 -2px 2px #50341c;color:#25160b;text-shadow:0 1px #ffdfb17a;font-family:Georgia,serif;font-size:16px;font-weight:bold;line-height:1.18}.plaque small{display:block;font-size:13px;letter-spacing:1px}
+.phone-scene{display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 53%,#311614 0%,#100b0c 60%,#070608 95%)}.phone-scene.blue{background:radial-gradient(ellipse at 50% 53%,#112744 0%,#0a0e17 60%,#06070b 95%)}.phone{position:relative;width:min(122vw,850px,calc((100dvh - 110px)*1.17));aspect-ratio:1.17;flex:none;isolation:isolate;touch-action:none;user-select:none;-webkit-user-select:none}.phone-picture{position:absolute;inset:0;background:url('./phone.png') center/100% 100% no-repeat;mask-image:linear-gradient(to bottom,transparent 0%,#000 5%,#000 78%,transparent 87%),linear-gradient(to right,transparent 0%,#000 10%,#000 90%,transparent 100%);mask-composite:intersect;-webkit-mask-composite:source-in;pointer-events:none}.blue .phone-picture{filter:hue-rotate(222deg) saturate(.85)}.handset{position:absolute;left:13%;top:0;width:76%;height:13%;z-index:4;border-radius:45%;touch-action:manipulation}.dial{position:absolute;left:50.6%;top:49%;width:62%;aspect-ratio:1;transform:translate(-50%,-50%);touch-action:none;z-index:3;isolation:isolate;border-radius:50%;filter:drop-shadow(0 7px 7px #000b)}.rotor{position:absolute;inset:0;border-radius:50%;transform:rotate(0deg);will-change:transform;background:radial-gradient(circle,#3f240d 0 34%,#f2d19b 34.5%,#795024 36%,#d4ab69 38%,transparent 39%),repeating-conic-gradient(from 6deg,#b9925b 0deg,#c8a575 1deg,#b38a52 2deg,#d3b47b 3deg,#bf9960 4deg),#b89059;box-shadow:inset 0 0 0 2px #7a4e25,inset 0 0 0 5px #ffe3a7,inset 0 0 0 9px #8c5e35,inset 0 0 0 11px #cf9e61,inset 0 0 23px 15px #4c28094a,0 0 0 1px #4c2e15;touch-action:none}.rotor:before{content:"";position:absolute;inset:8%;border-radius:50%;border:1px solid #ffe8b96a;box-shadow:0 0 0 1px #66471e40;pointer-events:none}.slot{position:absolute;transform:translate(-50%,-50%);width:16.4%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;padding:0;background:radial-gradient(circle at 45% 62%,#37221a,#140d0d 70%);border:2px solid #d8b681;box-shadow:0 1px 1px #ffe4b1,inset 0 3px 7px #000e,0 0 0 1px #765129;touch-action:none;overflow:hidden}.slot img{width:76%;height:76%;object-fit:contain;border-radius:19%;pointer-events:none;box-shadow:0 1px 3px #0007}.slot.blank{opacity:.78;pointer-events:none;background:radial-gradient(circle at 48% 65%,#68482c,#382419 70%)}.slot.selected{box-shadow:0 0 0 2px #fff0b5,0 0 15px #ffda80,inset 0 2px 6px #000;border-color:#ffecc3}.hub{position:absolute;left:50%;top:50%;width:34%;aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-content:center;text-align:center;border-radius:50%;padding:6%;background:radial-gradient(ellipse at 35% 20%,#a94338,#751317 45%,#340a0b 85%);border:3px solid #dbb47d;box-shadow:0 0 0 2px #6f411f,inset 0 1px 6px #000b,0 0 0 5px #e5ba78;pointer-events:none;font-family:Georgia,serif;font-weight:bold;color:#ffdc9c;text-shadow:0 2px 2px #000;font-size:clamp(27px,7vw,48px);z-index:1}.blue .hub{background:radial-gradient(ellipse at 35% 20%,#467bb5,#163e81 45%,#08152a 85%)}.hub.active{font:700 clamp(11px,3vw,20px)/1.12 system-ui;overflow-wrap:anywhere;padding:5%;text-shadow:0 1px 2px #000}.stop{position:absolute;left:50%;top:50%;width:23%;height:11%;transform-origin:0 50%;transform:rotate(45deg) translateX(172%);z-index:5;border-radius:70% 32% 42% 45%;background:linear-gradient(165deg,#fff0b6,#a2713a 23%,#e4bb7b 44%,#765026 78%,#4c2a13 94%);border:1px solid #f2d5a3;box-shadow:2px 4px 3px #000a,inset 0 1px #fff0c6;pointer-events:none}.stop.hit{filter:brightness(1.45)}.notice{position:absolute;bottom:8%;left:50%;transform:translateX(-50%);max-width:86%;font-size:14px;text-align:center;background:#130d0cea;border:1px solid #9d7b4d;border-radius:14px;padding:10px 15px;z-index:8;pointer-events:none}.notice[hidden]{display:none}
+@media(orientation:landscape) and (max-height:550px){.home{flex-direction:row;gap:12vw}.cap{width:25vw;height:23vh}.plaque{margin-bottom:5px}.phone{width:min(95vw,calc((100dvh - 52px)*1.17))}}
+@media(prefers-reduced-motion:reduce){.cap{transition:none}}
+</style>
+
+
+
+
+
+
+
+<meta name="yuch-version" content="1.0-r3">
+<meta name="theme-color" content="#132b30"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="YUCH Portal">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png"><link rel="shortcut icon" href="./favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+</head><body><main>
+<section class="screen home" id="home" aria-label="YUCH Portal"><button class="cap red" aria-label="Игры" data-mode="red"></button><button class="cap blue" aria-label="Приложения" data-mode="blue"></button></section>
+<section class="screen phone-scene" id="phoneScreen" hidden aria-label="Телефон"><div class="phone"><div class="phone-picture"></div><button class="handset" title="На главный экран" aria-label="На главный экран"></button><div class="dial"><div class="rotor" role="group" aria-label="Наборный диск"></div><div class="hub">ЮЧ</div><div class="stop"></div></div></div><div class="notice" role="status" hidden></div></section>
+<footer class="plaque">© Студия ЮЧ<small>2026</small></footer></main>
+<script>
+const CATALOG={"red": [[14, "Лютики и нолики", "https://verseshub.github.io/lutiki/", "icons/14.png"], [15, "Шахматы", "https://verseshub.github.io/Chess/", "icons/15.png"], [18, "Дурак", "https://verseshub.github.io/Durak/", "icons/18.png"], [17, "Домино", "https://verseshub.github.io/domino/", "icons/17.png"], [21, "Морской бой", "https://verseshub.github.io/torpedo/", "icons/21.png"], [16, "MEMENTO", "https://verseshub.github.io/Memento-cards/", "icons/16.png"], [22, "Чудики", "https://verseshub.github.io/chudiki/", "icons/22.png"], [23, "Yuch Arena", "https://verseshub.github.io/yuch-arena/", "icons/23.png"], [20, "Нефтяная паника", "https://verseshub.github.io/oil-panic/", "icons/20.png"], [19, "Цементный завод", "https://verseshub.github.io/Cement-factory/", "icons/19.png"]], "blue": [[5, "Стючебник", "https://verseshub.github.io/styuchebnik/", "icons/5.png"], [4, "Стючи", "https://verseshub.github.io/styuch/", "icons/4.png"], [7, "Древо", "https://verseshub.github.io/drevo/", "icons/7.png"], [9, "Шелест", "https://verseshub.github.io/shelest/", "icons/9.png"], [8, "Караоке", "https://verseshub.github.io/karaoke/", "icons/8.png"], [6, "Бухарики", "https://verseshub.github.io/Buhariki/", "icons/6.png"], [12, "Скан", "https://verseshub.github.io/Qr-scan/", "icons/12.png"], [10, "Универсальная утилита", "https://verseshub.github.io/utility/", "icons/10.png"], [11, "YUCH Analytics", "https://yuch-analytics.yurmail.workers.dev/", "icons/11.png"], [13, "YUCH Games", "https://verseshub.github.io/Yuch-games/", "icons/13.png"]]};
+const home=document.querySelector('#home'),screen=document.querySelector('#phoneScreen'),dial=document.querySelector('.dial'),rotor=document.querySelector('.rotor'),hub=document.querySelector('.hub'),stop=document.querySelector('.stop'),notice=document.querySelector('.notice');
+const STEP=360/13,STOP=45;
+let mode=null,drag=null,rotation=0,raf=0,lock=false,noticeTimer=0,launchTimer=0,audio=null;
+function tick(strong=false){try{audio ||= new (window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume();const n=strong?0.065:0.018, len=Math.floor(audio.sampleRate*n),buf=audio.createBuffer(1,len,audio.sampleRate),out=buf.getChannelData(0);for(let i=0;i<len;i++)out[i]=(Math.random()*2-1)*Math.exp(-i/(len*.15));const src=audio.createBufferSource(),f=audio.createBiquadFilter(),g=audio.createGain();src.buffer=buf;f.type='bandpass';f.frequency.value=strong?950:2200;f.Q.value=.8;g.gain.value=strong?.46:.24;src.connect(f).connect(g).connect(audio.destination);src.start()}catch{}}
+function angle(e){const r=dial.getBoundingClientRect();return Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)*180/Math.PI}
+function setRotation(v,sound=true){if(sound&&Math.floor(v/9)!==Math.floor(rotation/9))tick();rotation=v;rotor.style.transform='rotate('+v+'deg)'}
+function reset(){clearTimeout(launchTimer);cancelAnimationFrame(raf);drag=null;lock=false;rotor.style.transition='none';setRotation(0,false);rotor.querySelectorAll('.selected').forEach(el=>el.classList.remove('selected'));hub.textContent='ЮЧ';hub.classList.remove('active');stop.classList.remove('hit')}
+function showNotice(msg){clearTimeout(noticeTimer);notice.textContent=msg;notice.hidden=false;noticeTimer=setTimeout(()=>notice.hidden=true,2500)}
+function openMode(m){reset();mode=m;screen.className='screen phone-scene '+m;screen.hidden=false;home.hidden=true;notice.hidden=true;rotor.replaceChildren();for(let i=-3;i<10;i++){const app=i>=0?CATALOG[m][i]:null, travel=(i+3.5)*STEP, a=(STOP-travel)*Math.PI/180;let el=document.createElement(app?'button':'span');el.className='slot'+(app?'':' blank');el.style.left=(50+36.7*Math.cos(a))+'%';el.style.top=(50+36.7*Math.sin(a))+'%';if(app){el.type='button';el.title=app[1];el.setAttribute('aria-label',app[1]);el.dataset.id=app[0];el.dataset.travel=travel;const im=document.createElement('img');im.src=app[3];im.alt='';im.draggable=false;el.append(im);el.addEventListener('pointerdown',e=>begin(e,el,app,travel));el.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&!lock&&!drag){e.preventDefault();select(el,app);lock=true;animateTo(travel,()=>launch(app))}})}rotor.append(el)}}
+function goHome(){reset();mode=null;screen.hidden=true;home.hidden=false;notice.hidden=true}
+function select(el,app){el.classList.add('selected');hub.textContent=app[1];hub.classList.add('active');tick()}
+function begin(e,el,app,travel){if(lock||drag||e.button!==0)return;e.preventDefault();cancelAnimationFrame(raf);reset();select(el,app);drag={id:e.pointerId,el,app,travel,last:angle(e),value:0};el.setPointerCapture(e.pointerId)}
+function animateTo(target,done){cancelAnimationFrame(raf);const start=rotation,t=performance.now(),duration=Math.max(140,Math.min(660,Math.abs(target-start)*2.1));function frame(now){const p=Math.min(1,(now-t)/duration);setRotation(start+(target-start)*(1-Math.pow(1-p,2)));if(p<1)raf=requestAnimationFrame(frame);else done?.()}raf=requestAnimationFrame(frame)}
+function launch(app){drag=null;lock=true;stop.classList.add('hit');tick(true);try{navigator.vibrate?.(22)}catch{}if(!navigator.onLine){showNotice('Для открытия приложения нужна сеть');animateTo(0,reset);return}launchTimer=setTimeout(()=>window.location.assign(app[2]),85)}
+rotor.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId||lock)return;const a=angle(e);let d=((a-drag.last+540)%360)-180;drag.last=a;drag.value=Math.min(drag.travel,Math.max(0,drag.value+d));setRotation(drag.value);if(drag.value>=drag.travel-1.5){const app=drag.app;setRotation(drag.travel,false);launch(app)}});
+function abort(e){if(!drag||drag.id!==e.pointerId)return;drag=null;lock=true;animateTo(0,reset)}
+rotor.addEventListener('pointerup',abort);rotor.addEventListener('pointercancel',abort);rotor.addEventListener('lostpointercapture',abort);
+document.querySelectorAll('[data-mode]').forEach(el=>el.addEventListener('click',()=>openMode(el.dataset.mode)));document.querySelector('.handset').addEventListener('click',goHome);window.addEventListener('pageshow',()=>{if(mode)reset()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mode)goHome()});
+</script>
+
+<script id="yuch-pwa-loader">
+(()=>{
+ const VERSION="1.0-r3", REQUIRED=["./index.html","./icons/10.png","./icons/11.png","./icons/12.png","./icons/13.png","./icons/14.png","./icons/15.png","./icons/16.png","./icons/17.png","./icons/18.png","./icons/19.png","./icons/20.png","./icons/21.png","./icons/22.png","./icons/23.png","./icons/4.png","./icons/5.png","./icons/6.png","./icons/7.png","./icons/8.png","./icons/9.png","./phone.png"];
+ const set=(state,text)=>{document.documentElement.dataset.yuchOffline=state;document.documentElement.dataset.yuchOfflineDetail=text;};
+ const workerVersion=controller=>new Promise(resolve=>{if(!controller)return resolve(null);const ch=new MessageChannel();const timeout=setTimeout(()=>{ch.port1.close();resolve(null);},1000);ch.port1.onmessage=e=>{clearTimeout(timeout);ch.port1.close();resolve(e.data);};try{controller.postMessage('YUCH_VERSION',[ch.port2]);}catch(e){clearTimeout(timeout);resolve(null);}});
+ async function verify(reg){
+  try{
+   const expected='yuch:'+reg.scope+':'+VERSION;
+   const actual=await workerVersion(navigator.serviceWorker.controller);
+   if(!actual||actual.version!==VERSION||actual.cache!==expected||actual.protocol!==4)return false;
+   const keys=await caches.keys();if(!keys.includes(expected))return false;
+   const cache=await caches.open(expected);const doc=await cache.match(new URL('index.html',reg.scope).href);
+   if(!doc||!doc.ok||!(await doc.text()).includes('name="yuch-version" content="'+VERSION+'"'))return false;
+   const root=await cache.match(new URL('./',reg.scope).href);if(!root||!root.ok)return false;
+   for(const resource of REQUIRED){const entry=await cache.match(new URL(resource,reg.scope).href);if(!entry||!entry.ok)return false;}
+   set('ready','✓ Офлайн готово');return true;
+  }catch(error){console.warn('Offline verification:',error);return false;}
+ }
+ async function init(){
+  if(!('serviceWorker' in navigator)||!('caches' in window)){set('unsupported','Офлайн: откройте HTTPS в Safari');return;}
+  set('pending','Подготовка офлайн…');
+  try{
+   const register=()=>navigator.serviceWorker.register('./service-worker.js',{scope:'./',updateViaCache:'none'});
+   const existing=await navigator.serviceWorker.getRegistration('./');
+   const reg=existing||await register();
+   const check=async()=>{if(!await verify(reg))set('pending','Подготовка офлайн…');};
+   navigator.serviceWorker.addEventListener('controllerchange',async()=>{const actual=await workerVersion(navigator.serviceWorker.controller);if(actual&&actual.version!==VERSION){location.reload();return;}await check();});
+   reg.addEventListener('updatefound',()=>{const worker=reg.installing;if(worker)worker.addEventListener('statechange',check);});
+   // Explicitly re-register with cache bypass even for legacy registrations.
+   // Do not await network operations on the game startup path.
+   let updating=false;
+   async function refresh(){
+    if(updating||navigator.onLine===false)return;
+    updating=true;
+    try{
+     const fresh=await register();
+     await fresh.update();
+    }catch(error){console.warn('PWA update:',error);}
+    finally{updating=false;}
+   }
+   window.addEventListener('pageshow',refresh);
+   window.addEventListener('online',refresh);
+   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refresh();});
+   refresh();
+   // Check actual build/controller/cache, not merely serviceWorker.ready.
+   for(let i=0;i<20;i++){if(await verify(reg))return;await new Promise(r=>setTimeout(r,400));}
+   set('unverified','Офлайн не готов: откройте игру онлайн');
+  }catch(error){set('unverified','Офлайн: '+(error.name||'registration error'));console.warn('PWA registration:',error);}
+ }
+ init();
+})();
+</script>
+</body></html>
